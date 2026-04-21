@@ -1,6 +1,9 @@
 using System;
 using System.Collections;
-using Alteruna;
+using Alteruna.Multiplayer;
+using Alteruna.Multiplayer.Core.MethodArguments;
+using Alteruna.Multiplayer.Core.PacketProcessing.Reader;
+using Alteruna.Multiplayer.Core.PacketProcessing.Writer;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -40,12 +43,12 @@ namespace AlterunaCars
 			StartCoroutine(StartCountDown());
 		}
 
-		public override void AssembleData(Writer writer, byte LOD = 100)
+		public override void AssembleData(Writer writer, SerializeInfo info)
 		{
 			writer.Write((ushort)Countdown);
 		}
 
-		public override void DisassembleData(Reader reader, byte LOD = 100)
+		public override void DisassembleData(Reader reader, UnserializeInfo info)
 		{
 			Countdown = reader.ReadUshort();
 			StartCoroutine(StartCountDown());

@@ -1,5 +1,9 @@
 using System;
-using Alteruna;
+using Alteruna.Multiplayer;
+using Alteruna.Multiplayer.Core.MethodArguments;
+using Alteruna.Multiplayer.Core.PacketProcessing.Reader;
+using Alteruna.Multiplayer.Core.PacketProcessing.Writer;
+using Alteruna.Multiplayer.EventArgument;
 using UnityEngine;
 #if UNITY_EDITOR
 using UnityEditor;
@@ -254,7 +258,7 @@ namespace AlterunaCars
 			return Mathf.Lerp(pointA.Distance, pointB.Distance, percentage);
 		}
 
-		private void OnRoomLeft(Multiplayer arg0)
+		private void OnRoomLeft(RoomLeftEvent _)
 		{
 			IsStarted = false;
 		}
@@ -278,12 +282,12 @@ namespace AlterunaCars
 			RacingUI.Instance.PlayerReachedFinishLine(Multiplayer.GetUser(userId), time, lapTime);
 		}
 
-		public override void AssembleData(Writer writer, byte LOD = 100)
+		public override void AssembleData(Writer writer, SerializeInfo info)
 		{
 			writer.Write(IsStarted);
 		}
 
-		public override void DisassembleData(Reader reader, byte LOD = 100)
+		public override void DisassembleData(Reader reader, UnserializeInfo info)
 		{
 			var isStarted = reader.ReadBool();
 			if (isStarted && !IsStarted) StartTime = Time.time;

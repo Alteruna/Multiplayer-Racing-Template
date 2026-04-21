@@ -84,5 +84,8 @@ crashlytics-build.properties
 Lightmap-*
 
 # Alteruna files
-/[Aa]ssets/[Aa]lteruna/*
+/[Aa]ssets/[Aa]lteruna
 /[Aa]ssets/[Aa]lteruna.meta
+
+/[Aa]ssets/[Tt]extMesh Pro
+/[Aa]ssets/[Tt]extMesh Pro.meta

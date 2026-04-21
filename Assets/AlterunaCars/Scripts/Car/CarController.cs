@@ -1,4 +1,6 @@
-﻿using Alteruna;
+﻿using Alteruna.Multiplayer;
+using Alteruna.Multiplayer.Core;
+using Alteruna.Multiplayer.InputSynchronizable;
 using UnityEngine;
 
 namespace AlterunaCars
