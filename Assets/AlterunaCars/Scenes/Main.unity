@@ -16582,7 +16582,7 @@ GameObject:
   - component: {fileID: 499396491}
   - component: {fileID: 499396490}
   m_Layer: 5
-  m_Name: Text (Legacy)
+  m_Name: Wait for host Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17874,7 +17874,7 @@ GameObject:
   - component: {fileID: 864661083}
   - component: {fileID: 864661082}
   m_Layer: 5
-  m_Name: Button (Legacy)
+  m_Name: Start race Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19739,7 +19739,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1427713323}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 731237287, guid: 0ae8d181602a00248a82f64a684a1c88, type: 3}
+  m_Script: {fileID: 11500000, guid: 1caa0a7c0ebcac543968a2fd0d4dbb11, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   LogLevel: 2
@@ -19894,7 +19894,6 @@ MonoBehaviour:
   IsDevServer: 0
   AutoJoinFirstRoom: 0
   AutoJoinOwnRoom: 0
-  BroadcastEnabled: 0
   DevServerIP: 
   DevPort: 20010
   LANServerPort: 0
@@ -22215,7 +22214,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1992527346}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 29116766, guid: 0ae8d181602a00248a82f64a684a1c88, type: 3}
+  m_Script: {fileID: 11500000, guid: 783336771e82e62458fddb8548a20c5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   Multiplayer: {fileID: 0}

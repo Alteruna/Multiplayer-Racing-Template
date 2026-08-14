@@ -1144,7 +1144,7 @@ GameObject:
   - component: {fileID: 1049584436883714976}
   - component: {fileID: 7167802566828510576}
   - component: {fileID: 4595170374841955954}
-  - component: {fileID: 714002706741232016}
+  - component: {fileID: 6884436022935323424}
   m_Layer: 6
   m_Name: Alteruna Legacy Car
   m_TagString: Car
@@ -1183,7 +1183,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 8124743880926453607}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: -2141718255, guid: 0ae8d181602a00248a82f64a684a1c88, type: 3}
+  m_Script: {fileID: 11500000, guid: 70c7b1bdd0a94feba5a5f3e28f3e8de1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   Multiplayer: {fileID: 0}
@@ -1258,7 +1258,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 8124743880926453607}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1576325847, guid: 0ae8d181602a00248a82f64a684a1c88, type: 3}
+  m_Script: {fileID: 11500000, guid: de25291dc6047f44a9fa8bee8eabdbeb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   Multiplayer: {fileID: 0}
@@ -1269,16 +1269,17 @@ MonoBehaviour:
     Frequency: -1
   - Name: Low
     NetLOD: 1
-    Frequency: 0
+    Frequency: 10
   - Name: Mid
     NetLOD: 2
-    Frequency: 0
+    Frequency: 30
   - Name: High
     NetLOD: 3
-    Frequency: 0
+    Frequency: 50
   - Name: Max
     NetLOD: 4
-    Frequency: 500
+    Frequency: 120
+  Reliability: 2
   SyncEveryNUpdates: 4
   FullSyncEveryNSync: 8
   SendData: 1
@@ -1294,7 +1295,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 8124743880926453607}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: -1488051761, guid: 0ae8d181602a00248a82f64a684a1c88, type: 3}
+  m_Script: {fileID: 11500000, guid: 2632c6ec26e8d424d9f61157d0d4031c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   Multiplayer: {fileID: 0}
@@ -1514,7 +1515,7 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
---- !u!114 &714002706741232016
+--- !u!114 &6884436022935323424
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1523,7 +1524,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 8124743880926453607}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1639771573, guid: 0ae8d181602a00248a82f64a684a1c88, type: 3}
+  m_Script: {fileID: 11500000, guid: 64108ab79b6e8154b87d7dd3a0624493, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   Multiplayer: {fileID: 0}

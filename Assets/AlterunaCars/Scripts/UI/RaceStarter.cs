@@ -1,6 +1,6 @@
 using System;
 using System.Collections;
-using Alteruna.Multiplayer;
+using Alteruna.Multiplayer.Unity;
 using Alteruna.Multiplayer.Core.MethodArguments;
 using Alteruna.Multiplayer.Core.PacketProcessing.Reader;
 using Alteruna.Multiplayer.Core.PacketProcessing.Writer;
@@ -26,7 +26,8 @@ namespace AlterunaCars
 		{
 			Button.onClick.AddListener(StartRace);
 
-			Button.gameObject.SetActive(_isHost = Multiplayer.GetUser().IsHost);
+			_isHost = Multiplayer.LowestUserIndex == Multiplayer.GetUser();
+			Button.gameObject.SetActive(_isHost);
 
 			if (CountdownSounds.Length > 0 && _audioSource == null)
 			{
