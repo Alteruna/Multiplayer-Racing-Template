@@ -22218,6 +22218,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   Multiplayer: {fileID: 0}
+  _uidString: c4d17210-2f90-4f2b-99da-ca9debb64be4
   SpawnableObjects:
   - {fileID: 8124743880926453607, guid: f1e017339365ee64bab769520b437169, type: 3}
   - {fileID: 7479990748077972136, guid: 6c0c6fb168d240240bea2bd4ad3b507d, type: 3}
